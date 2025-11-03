@@ -1,0 +1,41 @@
+# ---------------------------
+# Python / Flask API project
+# ---------------------------
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment / secret files
+.env
+.env.*
+
+# SQLite / local DBs
+*.sqlite3
+instance/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Jupyter or notebook outputs
+.ipynb_checkpoints/
